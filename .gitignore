@@ -1,0 +1,11 @@
+# Local state and generated artifacts
+project.md
+timeline.md
+harness/node_modules/
+harness/.kernel/
+harness/runs/
+harness/agent-dir/auth.json
+harness/agent-dir/models-store.json
+harness/vendor/pi-*/
+**/__pycache__/
+*.pyc

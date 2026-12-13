@@ -1,0 +1,36 @@
+Codex Code Mode host, pinned for the RvC harness (2026-12-08)
+
+Binary
+  codex-code-mode-host.exe  copied from the local Codex 0.173.0 standalone package (bin/).
+  version 0.173.0, target x86_64-pc-windows-msvc (codex-package.json)
+  sha256 3b0da0e72c5a788c972ccbd5551ebd6fbf5888082afeeb3cd03645309ac4dfb3  (all hashes: SHA256SUMS)
+  The standalone package ships no LICENSE/NOTICE; both are taken from the tag below (Apache-2.0).
+
+Sources (src/, same relative paths as the repo)
+  tag rust-v0.173.0 (annotated tag object 1920a2494b8717bb64337a9b49a3fac4af586109)
+  commit fcff6f6317b59220fa4a928b10c8f75cc706960d (verified with git ls-remote)
+  fetched as raw downloads from https://raw.githubusercontent.com/openai/codex/<commit>/<path>
+  json_schema_types/type_expression.rs does not exist at this tag (404); it was added later.
+
+Diff against upstream/codex 06767c17 (full patch: diff_vs_06767c1.patch; +added in tag / -removed vs 06767c1)
+  identical             LICENSE, NOTICE
+  identical             code-mode-protocol/src/runtime.rs  (DEFAULT_EXEC_YIELD_TIME_MS = DEFAULT_WAIT_YIELD_TIME_MS = 10_000,
+                                                              DEFAULT_MAX_OUTPUT_TOKENS_PER_EXEC_CALL = 10_000)
+  identical             core/src/tools/code_mode/{execute_spec,wait_spec,output}.rs
+  identical             utils/string/src/truncate.rs
+  +0 -11                code-mode-protocol/src/grpc/codex.code_mode.v1.proto
+                        06767c1 adds SessionOpened.supports_tool_catalog_signature (4), ToolCallSucceeded.result_format (2)
+                        with enum ToolResultFormat, ToolDefinition.signature (8, reserved 7). The tag has none of them,
+                        consistent with the host reporting supports_tool_catalog_signature=false.
+  +0 -6                 code-mode-protocol/src/lib.rs  (06767c1 adds the catalog module, ToolCatalogFormat, ExecDefinitions,
+                        render_code_mode_signature, SchemaComposition, CodeModeToolResult)
+  +80 -238              code-mode-protocol/src/description.rs
+                        The tag has one EXEC_DESCRIPTION_TEMPLATE; 06767c1 splits it into INTRO/BODY/HELPERS templates and
+                        adds the Structured catalog format (signature lines, LEGACY_/SIGNATURE_ variants, helper_signatures,
+                        OMITTED_EXEC_TOOLS_GUIDANCE, yield_control guidance line, MAX_MIXED_MODE_DECLARATION_BYTES).
+                        => The Codex port must use the tag text, not 06767c1.
+  +22 -144              code-mode-protocol/src/description_override_tests.rs (golden tests follow the above)
+  +94 -301, +4 -224     code-mode-protocol/src/json_schema_types{,_tests}.rs (06767c1 adds type_expression.rs and
+                        SchemaComposition; the tag's TS renderer is simpler)
+  +4 -28                core/src/tools/code_mode/mod.rs (06767c1: ToolCallId type, MCP result dedup, write_stdin abort)
+  +1 -29                utils/output-truncation/src/lib.rs (06767c1 adds ErrorContextBudget; truncation itself unchanged)

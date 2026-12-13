@@ -1,0 +1,78 @@
+{
+	"providers": {
+		"scripted": {
+			"name": "Scripted (local, no spend)",
+			"baseUrl": "http://127.0.0.1:18080/v1",
+			"api": "openai-completions",
+			"apiKey": "scripted-local",
+			"models": [
+				{ "id": "dtc-A", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "dtc-F", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "dtc-F-mask", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "dtc-F-collapse", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "dtc-A-text", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "codex-B", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "codex-C", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "codex-D", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "codex-E", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "python-B", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "python-C", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "python-D", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "python-E", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "python-B-sandbox", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "dtc-A-compact", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 18184, "maxTokens": 8192 },
+				{ "id": "dtc-A-overflow", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 200000, "maxTokens": 8192 },
+				{ "id": "python-C-compact", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 16884, "maxTokens": 8192 },
+				{ "id": "python-D-compact", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 16884, "maxTokens": 8192 },
+				{ "id": "codex-C-compact", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 16884, "maxTokens": 8192 },
+				{ "id": "codex-D-compact", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 16884, "maxTokens": 8192 }
+			]
+		},
+		"relay": {
+			"name": "Relay (a person or agent plays the model, no spend)",
+			"baseUrl": "http://127.0.0.1:18083/v1",
+			"api": "openai-completions",
+			"apiKey": "relay-local",
+			"models": [
+				{ "id": "me", "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }, "contextWindow": 1000000, "maxTokens": 32768 }
+			]
+		},
+		"openrouter": {
+			"modelOverrides": {
+				"deepseek/deepseek-v4.1-flash-1017": {
+					"compat": { "openRouterRouting": { "order": ["DeepSeek"], "allow_fallbacks": false } }
+				}
+			}
+		},
+		"anthropic": {
+			"modelOverrides": {
+				"claude-haiku-5-5": { "compat": { "supportsMessageThreads": false, "supportsMidConvoToolChanges": false } },
+				"claude-sonnet-5-5": { "compat": { "supportsMessageThreads": false, "supportsMidConvoToolChanges": false } }
+			}
+		},
+		"openai": {
+			"modelOverrides": {
+				"gpt-6-luna": { "contextWindow": 1050000, "maxTokens": 32000, "compat": { "supportsAdditionalTools": false, "supportsToolSearch": false, "supportsMidConvoEffort": false } }
+			}
+		},
+		"nebius": {
+			"name": "Nebius Token Factory",
+			"baseUrl": "https://api.tokenfactory.nebius.com/v1",
+			"api": "openai-completions",
+			"apiKey": "$NEBIUS_API_KEY",
+			"models": [
+				{
+					"id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+					"name": "DeepSeek V4.1 Flash 1017 (Nebius, fp4)",
+					"reasoning": true,
+					"input": ["text"],
+					"cost": { "input": 0.3, "output": 1.2, "cacheRead": 0.006, "cacheWrite": 0 },
+					"contextWindow": 1048576,
+					"maxTokens": 32000,
+					"thinkingLevelMap": { "off": "none", "minimal": null, "low": "low", "medium": null, "high": "high", "xhigh": null, "max": "max" },
+					"compat": { "thinkingFormat": "openai", "supportsReasoningEffort": true, "requiresReasoningContentOnAssistantMessages": true, "supportsStore": false, "maxTokensField": "max_tokens", "promptCacheKeyMode": "enabled" }
+				}
+			]
+		}
+	}
+}

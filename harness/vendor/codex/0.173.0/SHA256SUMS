@@ -1,0 +1,16 @@
+3b0da0e72c5a788c972ccbd5551ebd6fbf5888082afeeb3cd03645309ac4dfb3 *codex-code-mode-host.exe
+d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc *./LICENSE
+9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915 *./NOTICE
+64ca095383c663d9ddfc7480ff43be5b25fc0fc5d99a1dd152d9360812b9e102 *./codex-rs/code-mode-protocol/src/description.rs
+d8b1c1c487fad008b1c4f4bd9ebe834a9db36a5dc74103d4097f9c7dc58325d7 *./codex-rs/code-mode-protocol/src/description_override_tests.rs
+55dc2102d9b083857eff9c938fa45887a6b43e8d9f174bf7142bb782e8d555fc *./codex-rs/code-mode-protocol/src/grpc/codex.code_mode.v1.proto
+659eb7f9dc4247cbc322056c1bcc9850173f590d4409bcbb8512db5d993a650c *./codex-rs/code-mode-protocol/src/json_schema_types.rs
+70289a7918b9eddd83657a8a124d5cfad4898f53621240f0ed0d07985388911b *./codex-rs/code-mode-protocol/src/json_schema_types_tests.rs
+e57495942eb650e3a6ec3d31935daabab639da895db3897604c703488e37e805 *./codex-rs/code-mode-protocol/src/lib.rs
+c4ec839bd970851ffaec88435a0d7e9b9aa9bf00a1cfb62f3c8a568a5667572e *./codex-rs/code-mode-protocol/src/runtime.rs
+0a437a40932b7b05ebd9700889a7dc379015768b9cd0529cc71f02f3e16e2a5e *./codex-rs/core/src/tools/code_mode/execute_spec.rs
+d314a207a8f8375c7d8a3918af5ec69246afb4784440efe0946cde1e115e29de *./codex-rs/core/src/tools/code_mode/mod.rs
+d181ac11c34c723a61ec5c3eb067381b9d99d5e760b2128df8c1f414c2bac121 *./codex-rs/core/src/tools/code_mode/output.rs
+614be2acf76c4cd5ef079f04e7216526a58eb9f957fd4dcdea5c3d6dadf0a1b3 *./codex-rs/core/src/tools/code_mode/wait_spec.rs
+d10f353988351529a10a3b2ee45cf3da6b868934825abed48e20bab1bd82047e *./codex-rs/utils/output-truncation/src/lib.rs
+40307eec11ed65d2bb85b9832d751c9516bd509d1fcd7b1ea83d1b1e25242a28 *./codex-rs/utils/string/src/truncate.rs

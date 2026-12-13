@@ -1,0 +1,13 @@
+{
+  "canvas": {"type": "canvas", "params": {"data_dir": "{task_workspace}/local_db/canvas"}},
+  "email": {"type": "email", "params": {"data_dir": "{task_workspace}/local_db/emails"}},
+  "excel": {"type": "excel", "params": {"excel_files_path": "{agent_workspace}"}},
+  "filesystem": {"type": "filesystem", "params": {"workspace_path": "{agent_workspace}"}},
+  "memory": {"type": "memory", "params": {"memory_file_path": "{task_workspace}/local_db/memory/memory.json"}},
+  "google_cloud": {"type": "google_cloud", "params": {"data_dir": "{task_workspace}/local_db/google_cloud"}},
+  "google_sheet": {"type": "google_sheet", "params": {"data_dir": "{task_workspace}/local_db/google_sheets"}},
+  "woocommerce": {"type": "woocommerce", "params": {"data_dir": "{task_workspace}/local_db/woocommerce"}},
+  "calendar": {"type": "calendar", "params": {"data_dir": "{task_workspace}/local_db/calendar"}},
+  "snowflake": {"type": "snowflake", "params": {"data_dir": "{task_workspace}/local_db/snowflake"}},
+  "pdf_tools": {"type": "pdf_tools", "params": {"workspace_path": "{agent_workspace}", "tempfile_dir": "{task_workspace}/.pdf_tools_tempfiles"}}
+}

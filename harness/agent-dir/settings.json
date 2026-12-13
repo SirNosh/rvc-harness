@@ -1,0 +1,18 @@
+{
+	"compaction": {
+		"enabled": true,
+		"modelOverrides": {
+			"scripted/dtc-A-compact": { "keepRecentTokens": 200 },
+			"scripted/dtc-A-overflow": { "keepRecentTokens": 1 },
+			"scripted/python-C-compact": { "keepRecentTokens": 1 },
+			"scripted/python-D-compact": { "keepRecentTokens": 1 },
+			"scripted/codex-C-compact": { "keepRecentTokens": 1 },
+			"scripted/codex-D-compact": { "keepRecentTokens": 1 }
+		}
+	},
+	"retry": { "enabled": true, "maxRetries": 8, "baseDelayMs": 2000, "provider": { "maxRetries": 10 } },
+	"httpIdleTimeoutMs": 120000,
+	"cacheWarming": "off",
+	"transport": "sse",
+	"defaultTools": []
+}

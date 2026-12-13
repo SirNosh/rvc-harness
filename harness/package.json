@@ -1,0 +1,22 @@
+{
+	"name": "rvc-harness",
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"protobufjs": "7.6.6",
+		"@earendil-works/pi-coding-agent": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-coding-agent-1.8.0-2659668796e7.tgz"
+	},
+	"overrides": {
+		"@earendil-works/chord": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-chord-1.8.0-d6d316df963c.tgz",
+		"@earendil-works/pi-agent-core": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-agent-core-1.8.0-20f85217e151.tgz",
+		"@earendil-works/pi-ai": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-ai-1.8.0-a9c32d19f222.tgz",
+		"@earendil-works/pi-codemode": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-codemode-1.8.0-28d2dc10e8dc.tgz",
+		"@earendil-works/pi-coding-agent": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-coding-agent-1.8.0-2659668796e7.tgz",
+		"@earendil-works/pi-durable": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-durable-1.8.0-85ebf438a2b6.tgz",
+		"@earendil-works/pi-env": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-env-1.8.0-d45eff099969.tgz",
+		"@earendil-works/pi-mcp": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-mcp-1.8.0-3d66183dfe12.tgz",
+		"@earendil-works/pi-schema": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-schema-1.8.0-0c2395400477.tgz",
+		"@earendil-works/pi-telemetry": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-telemetry-1.8.0-8ea0d20350d7.tgz",
+		"@earendil-works/pi-tui": "file:./vendor/pi-b09d0d9/tarballs/earendil-works-pi-tui-1.8.0-3c6c70600bc7.tgz"
+	}
+}

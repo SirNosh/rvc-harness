@@ -1,0 +1,5 @@
+{
+	"instruction": "The median() function in stats.js returns wrong results. Fix it so that test.js passes.",
+	"fixture": "workspace",
+	"check": ["node", "{TASK_DIR}/check.mjs"]
+}
